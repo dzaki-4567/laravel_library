@@ -1,0 +1,2 @@
+- [x] Update RoleSeeder.php to create "member" role instead of "user"
+- [x] Fix BorrowController.php queries to use correct relationship 'role' and column 'role_name'
